@@ -1,0 +1,3 @@
+function abrirLink() {
+  window.open("https://youtube.com");
+}
